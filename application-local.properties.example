@@ -1,0 +1,5 @@
+# 1. Copy this file and name the copy: application-local.properties
+# 2. Put your own MySQL root password below.
+# The copy is listed in .gitignore, so it is never uploaded to GitHub.
+
+spring.datasource.password=YOUR_MYSQL_PASSWORD
